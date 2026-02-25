@@ -1,7 +1,7 @@
 library(tidyverse)
 
 #Question 1
-sample_data <- read_csv("/Users/cailynhaube/Library/CloudStorage/OneDrive-UniversityofTennessee/Class/S2026/DataReproducibility/micr_rda_c5_7_haubein/data/sample_data.csv")
+sample_data <- read_csv("data/sample_data.csv")
   sample_named <- sample_data |> 
     rename(
       id = `Student ID`,
